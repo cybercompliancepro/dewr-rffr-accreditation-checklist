@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this checklist, please cite it as below."
+title: "DEWR RFFR Accreditation Checklist"
+type: dataset
+authors: [{name: "Cyber Compliance Pro Australia"}]
+date-released: 2026-11-27
+url: "https://cybercompliancepro.com/blog/dewr-rffr-accreditation/"
+repository-code: "https://github.com/cybercompliancepro/dewr-rffr-accreditation-checklist"
+license: CC-BY-4.0
+abstract: "Plain-language checklist for DEWR RFFR (Right Fit For Risk) accreditation: Categories 1, 2A and 2B, Milestones 1 to 3 and what to prepare."
+keywords: [RFFR, DEWR, ISO 27001, accreditation, Australia, information security]
